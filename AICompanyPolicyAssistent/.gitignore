@@ -1,0 +1,8 @@
+__pycache__/
+.commandcode/
+.venv/
+docs/
+.env
+*.pyc
+data/
+vectorstore/chroma_db/
